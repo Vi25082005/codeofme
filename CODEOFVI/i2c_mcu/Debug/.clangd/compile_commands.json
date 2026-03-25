@@ -1,0 +1,27 @@
+[
+   {
+      "directory" : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug",
+      "command"   : "clang++ -D__MSPM0G3519__ -D__USE_SYSCONFIG__ -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu\" -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug\" -I\"D:/mspm0-sdk-main/source/third_party/CMSIS/Core/Include\" -I\"D:/mspm0-sdk-main/source\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug/ti_msp_dl_config.c"
+   },
+   {
+      "directory" : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug",
+      "command"   : "clang++ -D__MSPM0G3519__ -D__USE_SYSCONFIG__ -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu\" -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug\" -I\"D:/mspm0-sdk-main/source/third_party/CMSIS/Core/Include\" -I\"D:/mspm0-sdk-main/source\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/drivers/i2c.c"
+   },
+   {
+      "directory" : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug",
+      "command"   : "clang++ -D__MSPM0G3519__ -D__USE_SYSCONFIG__ -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu\" -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug\" -I\"D:/mspm0-sdk-main/source/third_party/CMSIS/Core/Include\" -I\"D:/mspm0-sdk-main/source\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/drivers/mpu6050.c"
+   },
+   {
+      "directory" : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug",
+      "command"   : "clang++ -D__MSPM0G3519__ -D__USE_SYSCONFIG__ -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu\" -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug\" -I\"D:/mspm0-sdk-main/source/third_party/CMSIS/Core/Include\" -I\"D:/mspm0-sdk-main/source\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/drivers/uart.c"
+   },
+   {
+      "directory" : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug",
+      "command"   : "clang++ -D__MSPM0G3519__ -D__USE_SYSCONFIG__ -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu\" -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/Debug\" -I\"D:/mspm0-sdk-main/source/third_party/CMSIS/Core/Include\" -I\"D:/mspm0-sdk-main/source\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"D:/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/i2c_mcu/main.c"
+   }
+]

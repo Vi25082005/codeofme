@@ -1,0 +1,7 @@
+[
+   {
+      "directory" : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/empty/Debug",
+      "command"   : "clang++ -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/empty\" -I\"D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/empty/Debug\" -I\"D:/mspm0_sdk_2_10_00_04/source/third_party/CMSIS/Core/Include\" -I\"D:/mspm0_sdk_2_10_00_04/source\" -I\"C:/TI/gcc_arm_none_eabi_9_2_1/arm-none-eabi/include/newlib-nano\" -I\"C:/TI/gcc_arm_none_eabi_9_2_1/arm-none-eabi/include\" -isystem\"C:/TI/gcc_arm_none_eabi_9_2_1/arm-none-eabi/include/c++/9.2.1\" -isystem\"C:/TI/gcc_arm_none_eabi_9_2_1/arm-none-eabi/include/c++/9.2.1/arm-none-eabi\" -isystem\"C:/TI/gcc_arm_none_eabi_9_2_1/arm-none-eabi/include/c++/9.2.1/backward\" -isystem\"C:/TI/gcc_arm_none_eabi_9_2_1/lib/gcc/arm-none-eabi/9.2.1/include\" -isystem\"C:/TI/gcc_arm_none_eabi_9_2_1/lib/gcc/arm-none-eabi/9.2.1/include-fixed\" -isystem\"C:/TI/gcc_arm_none_eabi_9_2_1/arm-none-eabi/include\" -std=c99 -xc",
+      "file"      : "D:/Desktop/CODEOFVI/CODEOFVI/CODEOFVI/empty/empty.c"
+   }
+]
